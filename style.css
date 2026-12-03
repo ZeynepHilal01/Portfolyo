@@ -1,0 +1,119 @@
+:root {
+    --mor-koyu: #4a148c;
+    --mor-orta: #6a1b9a;
+    --turuncu: #ff6d00;
+    --turuncu-acik: #ff9e40;
+    --arka-plan: #faf8fc;
+    --metin-renk: #2d2d2d;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    background-color: var(--arka-plan);
+    color: var(--metin-renk);
+}
+
+header {
+    background: linear-gradient(135deg, var(--mor-koyu), var(--mor-orta));
+    color: white;
+    text-align: center;
+    padding: 3.5rem 1rem;
+    border-bottom: 5px solid var(--turuncu);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 0.5px;
+}
+
+.subtitle {
+    margin-top: 0.5rem;
+    font-size: 1.15rem;
+    color: var(--turuncu-acik);
+    font-weight: 500;
+}
+
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    margin-bottom: 25px;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(74, 20, 140, 0.08);
+    border-left: 5px solid var(--mor-orta);
+}
+
+h2 {
+    color: var(--mor-koyu);
+    margin-top: 0;
+    border-bottom: 2px solid #f0e6f6;
+    padding-bottom: 10px;
+}
+
+.skills-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.skills-list li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.skills-list li:last-child {
+    border-bottom: none;
+}
+
+.skills-list strong {
+    color: var(--turuncu);
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--turuncu);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #e65100;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--mor-koyu);
+    border: 2px solid var(--mor-koyu);
+}
+
+.btn-outline:hover {
+    background-color: var(--mor-koyu);
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
